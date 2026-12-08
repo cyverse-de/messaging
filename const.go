@@ -30,6 +30,9 @@ const (
 	//RunningState is when a job is running.
 	RunningState JobState = "Running"
 
+	//SuspendedState is when an interactive job is suspended and can be resumed.
+	SuspendedState JobState = "Suspended"
+
 	//ImpendingCancellationState is when a job is running but the current step is about
 	//to reach its expiration time.
 	ImpendingCancellationState JobState = "ImpendingCancellation"
